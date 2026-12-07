@@ -1,0 +1,5 @@
+-keepattributes Signature
+-keepattributes *Annotation*
+-keep class com.mohammedai.lens.ai.model.** { *; }
+-keep class com.mohammedai.lens.search.model.** { *; }
+-keep class com.mohammedai.lens.data.local.** { *; }
