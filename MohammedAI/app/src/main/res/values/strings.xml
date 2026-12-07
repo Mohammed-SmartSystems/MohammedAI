@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">MOHAMMED AI</string>
+    <string name="tile_label">لقطة ذكية</string>
+    <string name="subtitle_lens">العدسة الذكية لتحليل محتوى الشاشة والفيديو</string>
+
+    <!-- Permissions & Setup -->
+    <string name="status_overlay_granted">صلاحية الظهور فوق التطبيقات: مفعّلة</string>
+    <string name="status_overlay_missing">صلاحية الظهور فوق التطبيقات: غير مفعّلة</string>
+    <string name="btn_grant_overlay">تفعيل الظهور فوق التطبيقات</string>
+    <string name="btn_add_tile_guide">إضافة «لقطة ذكية» للوحة الاختصارات</string>
+    <string name="btn_start_lens_now">تشغيل العدسة الذكية الآن</string>
+    <string name="tile_guide_message">اسحب لوحة الإشعارات السريعة لأسفل، اضغط على زر التعديل (القلم)، ثم اسحب أيقونة «لقطة ذكية» وضعها بجانب Wi-Fi لسهولة الوصول أثناء مشاهدة الفيديو أو التصفح.</string>
+
+    <!-- Backend Settings -->
+    <string name="backend_url_label">رابط الخادم الآمن (Backend URL)</string>
+    <string name="btn_save_backend">حفظ الإعدادات</string>
+    <string name="backend_saved">تم حفظ رابط الخادم بنجاح</string>
+
+    <!-- Floating Lens Overlay -->
+    <string name="lens_header_title">عدسة MOHAMMED AI</string>
+    <string name="tab_ai_analysis">التحليل الذكي</string>
+    <string name="tab_ocr_text">النصوص والروابط</string>
+    <string name="tab_web_search">البحث والمراجع</string>
+    <string name="btn_analyze">تحليل</string>
+    <string name="btn_crop_region">تحديد جزء</string>
+    <string name="btn_recapture">إعادة الالتقاط</string>
+    <string name="btn_copy_text">نسخ النص</string>
+    <string name="btn_open_source">فتح المصدر</string>
+    <string name="btn_save_close">حفظ وإغلاق</string>
+    <string name="btn_close">إغلاق</string>
+    <string name="hint_lens_query">اسأل عن المحتوى الملتقط (شرح، ترجمة، مقارنة...)</string>
+    <string name="analyzing_frame">جاري تحليل الإطار واستخراج النصوص...</string>
+    <string name="searching_sources">جاري البحث عن المصادر والمراجع...</string>
+    <string name="offline_notice">لا يوجد اتصال بالإنترنت: تم عرض التحليل المحلي (OCR والتعرف على العناصر) فقط، والبحث الخارجي غير متاح حاليًا.</string>
+    <string name="backend_missing_notice">الخادم السحابي غير متصل أو بدون مفتاح API: تم تشغيل التحليل المحلي بنجاح. اربط خادم Backend لتفعيل تحليل الرؤية العميق.</string>
+    <string name="copied_to_clipboard">تم نسخ النص إلى الحافظة</string>
+    <string name="saved_and_closed">تم حفظ النتيجة في السجل</string>
+    <string name="no_text_detected">لم يتم رصد نصوص واضحة في هذه اللقطة</string>
+    <string name="no_sources_found">لم يتم العثور على مراجع خارجية مطابقة</string>
+    <string name="overlay_blocked_fallback">تعذر فتح النافذة العائمة بسبب قيود النظام أو عدم تفعيل الإذن. يرجى تفعيل إذن الظهور فوق التطبيقات.</string>
+
+    <!-- History -->
+    <string name="history_title">سجل اللقطات والنتائج</string>
+    <string name="history_empty">لا توجد لقطات محفوظة بعد. استخدم «لقطة ذكية» من الاختصارات السريعة.</string>
+    <string name="btn_share">مشاركة</string>
+    <string name="btn_delete">حذف</string>
+
+    <!-- Notifications -->
+    <string name="notif_channel_name">خدمة العدسة الذكية</string>
+    <string name="notif_capture_title">MOHAMMED AI — جاري الالتقاط</string>
+    <string name="notif_lens_active">العدسة الذكية نشطة فوق الشاشة</string>
+</resources>

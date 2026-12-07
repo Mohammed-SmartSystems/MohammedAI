@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">MOHAMMED AI</string>
+    <string name="tile_label">Smart Lens</string>
+    <string name="subtitle_lens">Smart Lens for Screen &amp; Video Frame Analysis</string>
+
+    <string name="status_overlay_granted">Display over other apps: Enabled</string>
+    <string name="status_overlay_missing">Display over other apps: Disabled</string>
+    <string name="btn_grant_overlay">Enable Overlay Permission</string>
+    <string name="btn_add_tile_guide">Add Smart Lens to Quick Settings</string>
+    <string name="btn_start_lens_now">Launch Smart Lens Now</string>
+    <string name="tile_guide_message">Pull down Quick Settings, tap Edit, and drag the Smart Lens tile next to Wi-Fi for instant access while watching videos or browsing.</string>
+
+    <string name="backend_url_label">Secure Backend URL</string>
+    <string name="btn_save_backend">Save Settings</string>
+    <string name="backend_saved">Backend URL saved</string>
+
+    <string name="lens_header_title">MOHAMMED AI Lens</string>
+    <string name="tab_ai_analysis">Smart Analysis</string>
+    <string name="tab_ocr_text">Text &amp; Links</string>
+    <string name="tab_web_search">Search &amp; Sources</string>
+    <string name="btn_analyze">Analyze</string>
+    <string name="btn_crop_region">Select Region</string>
+    <string name="btn_recapture">Re-capture</string>
+    <string name="btn_copy_text">Copy Text</string>
+    <string name="btn_open_source">Open Source</string>
+    <string name="btn_save_close">Save &amp; Close</string>
+    <string name="btn_close">Close</string>
+    <string name="hint_lens_query">Ask about this capture (explain, translate, compare...)</string>
+    <string name="analyzing_frame">Analyzing frame and extracting text...</string>
+    <string name="searching_sources">Searching credible sources...</string>
+    <string name="offline_notice">Offline: Showing local OCR and object analysis only. External web search is currently unavailable.</string>
+    <string name="backend_missing_notice">Backend not configured: Local analysis completed. Connect your backend server for deep Vision AI.</string>
+    <string name="copied_to_clipboard">Copied to clipboard</string>
+    <string name="saved_and_closed">Saved to history</string>
+    <string name="no_text_detected">No clear text detected in this frame</string>
+    <string name="no_sources_found">No matching external sources found</string>
+    <string name="overlay_blocked_fallback">Cannot display floating overlay due to system restrictions or missing permission.</string>
+
+    <string name="history_title">Saved Captures &amp; Results</string>
+    <string name="history_empty">No saved captures yet. Tap Smart Lens from Quick Settings.</string>
+    <string name="btn_share">Share</string>
+    <string name="btn_delete">Delete</string>
+
+    <string name="notif_channel_name">Smart Lens Service</string>
+    <string name="notif_capture_title">MOHAMMED AI — Capturing</string>
+    <string name="notif_lens_active">Smart Lens overlay is active</string>
+</resources>

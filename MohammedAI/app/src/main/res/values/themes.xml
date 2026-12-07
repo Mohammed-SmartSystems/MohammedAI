@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.MohammedAI" parent="Theme.Material3.Dark.NoActionBar">
+        <item name="colorPrimary">@color/lens_primary</item>
+        <item name="colorPrimaryVariant">@color/lens_primary_variant</item>
+        <item name="colorSecondary">@color/lens_secondary</item>
+        <item name="android:windowBackground">@color/lens_bg_dark</item>
+        <item name="colorSurface">@color/lens_surface</item>
+        <item name="android:statusBarColor">@color/lens_bg_dark</item>
+        <item name="android:navigationBarColor">@color/lens_bg_dark</item>
+    </style>
+
+    <style name="Theme.MohammedAI.Translucent" parent="Theme.Material3.Dark.NoActionBar">
+        <item name="android:windowIsTranslucent">true</item>
+        <item name="android:windowBackground">@android:color/transparent</item>
+        <item name="android:windowContentOverlay">@null</item>
+        <item name="android:windowNoTitle">true</item>
+        <item name="android:windowIsFloating">true</item>
+        <item name="android:backgroundDimEnabled">false</item>
+    </style>
+</resources>
