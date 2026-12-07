@@ -29,8 +29,8 @@ class EntityExtractor {
         )
 
         val keywords = text
-            .replace(Regex("https?://\S+"), " ")
-            .split(Regex("[\s,.;:!?()\[\]"'،؛]+"))
+            .replace(Regex("""https?://\S+"""), " ")
+            .split(Regex("""[\s,.;:!?()\[\]"'،؛]+"""))
             .map { it.trim() }
             .filter { it.length >= 3 && it.lowercase() !in stopWords }
             .distinct()
@@ -55,14 +55,14 @@ class EntityExtractor {
 
     companion object {
         private val URL_PATTERN = Pattern.compile(
-            "(https?://[\w\-._~:/?#\[\]@!$&'()*+,;=%]+)",
+            """(https?://[\w\-._~:/?#\[\]@!$&'()*+,;=%]+)""",
             Pattern.CASE_INSENSITIVE
         )
         private val EMAIL_PATTERN = Pattern.compile(
-            "[a-zA-Z0-9._%+\-]+@[a-zA-Z0-9.\-]+\.[a-zA-Z]{2,}"
+            """[a-zA-Z0-9._%+\-]+@[a-zA-Z0-9.\-]+\.[a-zA-Z]{2,}"""
         )
         private val DATE_PATTERN = Pattern.compile(
-            "\b(\d{1,4}[-/]\d{1,2}[-/]\d{1,4})\b"
+            """\b(\d{1,4}[-/]\d{1,2}[-/]\d{1,4})\b"""
         )
     }
 }
